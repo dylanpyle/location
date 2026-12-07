@@ -14,6 +14,22 @@
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
+      "timestamp": 1796594400000
+    },
+    {
+      "lat": 43.6,
+      "lng": -79.4,
+      "city": "Toronto",
+      "state": "ON",
+      "region": "Canada",
+      "timestamp": 1796495400000
+    },
+    {
+      "lat": 42.4,
+      "lng": -83.1,
+      "city": "Detroit",
+      "state": "MI",
+      "region": "United States",
       "timestamp": 1795302117526
     },
     {
