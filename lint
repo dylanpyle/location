@@ -1,0 +1,46 @@
+#!/bin/bash
+
+set -o errexit
+set -o nounset
+set -o pipefail
+set -o noglob
+
+cd "$(dirname "$0")"
+
+problems=$(jq -r '
+  def describe: "\(.city // "?") @ \(.timestamp // "?")";
+
+  .locations as $l
+  | (
+      $l | to_entries[] | .key as $i | .value as $e
+      | (
+          ("lat", "lng", "timestamp") as $k
+          | select($e[$k] | type != "number")
+          | "entry \($i) (\($e | describe)): missing or non-numeric \($k)"
+        ),
+        (
+          ("city", "state", "region") as $k
+          | select(($e[$k] | type != "string") or $e[$k] == "")
+          | "entry \($i) (\($e | describe)): missing or empty \($k)"
+        ),
+        (
+          ("lat", "lng") as $k
+          | select($e[$k] | type == "number")
+          | select($e[$k] | tostring | test("^-?[0-9]+(\\.[0-9])?$") | not)
+          | "entry \($i) (\($e | describe)): \($k) \($e[$k]) has more than one decimal"
+        )
+    ),
+    (
+      range(1; $l | length) as $i
+      | select(($l[$i].timestamp | type == "number") and ($l[$i - 1].timestamp | type == "number"))
+      | select($l[$i].timestamp > $l[$i - 1].timestamp)
+      | "entry \($i) (\($l[$i] | describe)): newer than the entry above it"
+    )
+' somewhere.json)
+
+if [[ -n "$problems" ]]; then
+  echo "$problems"
+  exit 1
+fi
+
+echo "somewhere.json OK"
