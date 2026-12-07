@@ -145,8 +145,8 @@
       "timestamp": 1788817168219
     },
     {
-      "lat": 40.79,
-      "lng": -119.23,
+      "lat": 40.8,
+      "lng": -119.2,
       "city": "Black Rock City",
       "state": "NV",
       "region": "United States",
@@ -1377,40 +1377,40 @@
       "timestamp": 1725913810599
     },
     {
-      "lat": 42.41,
-      "lng": -83.06,
+      "lat": 42.4,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1725555624429
     },
     {
-      "lat": 40.83,
-      "lng": -115.78,
+      "lat": 40.8,
+      "lng": -115.8,
       "city": "Elko",
       "state": "NV",
       "region": "United States",
       "timestamp": 1725426001572
     },
     {
-      "lat": 40.83,
-      "lng": -115.76,
+      "lat": 40.8,
+      "lng": -115.8,
       "city": "Elko",
       "state": "NV",
       "region": "United States",
       "timestamp": 1725336014074
     },
     {
-      "lat": 39.51,
-      "lng": -119.81,
+      "lat": 39.5,
+      "lng": -119.8,
       "city": "Reno",
       "state": "NV",
       "region": "United States",
       "timestamp": 1724360400926
     },
     {
-      "lat": 41.12,
-      "lng": -104.84,
+      "lat": 41.1,
+      "lng": -104.8,
       "city": "Cheyenne",
       "state": "WY",
       "region": "United States",
@@ -1441,20 +1441,20 @@
       "timestamp": 1722952802833
     },
     {
-      "lat": 32.7,
-      "lng": -82.7,
-      "city": "Wrightsville",
-      "state": "GA",
-      "region": "United States",
-      "timestamp": 1722730531003
-    },
-    {
       "lat": 42.4,
       "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1722830401906
+    },
+    {
+      "lat": 32.7,
+      "lng": -82.7,
+      "city": "Wrightsville",
+      "state": "GA",
+      "region": "United States",
+      "timestamp": 1722730531003
     },
     {
       "lat": 42.2,
@@ -1538,38 +1538,38 @@
     },
     {
       "lat": 42.2,
-      "lng": -83.36,
+      "lng": -83.4,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1717362001438
     },
     {
-      "lat": 42.41,
-      "lng": -83.06,
+      "lat": 42.4,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1717178401036
     },
     {
-      "lat": 42.41,
-      "lng": -83.06,
+      "lat": 42.4,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1716987601523
     },
     {
-      "lat": 42.41,
-      "lng": -83.06,
+      "lat": 42.4,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
       "timestamp": 1716476401517
     },
     {
-      "lat": 42.38,
+      "lat": 42.4,
       "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
@@ -1577,8 +1577,8 @@
       "timestamp": 1716389527678
     },
     {
-      "lat": 42.41,
-      "lng": -83.06,
+      "lat": 42.4,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
@@ -1586,7 +1586,7 @@
     },
     {
       "lat": 42.4,
-      "lng": -83.06,
+      "lng": -83.1,
       "city": "Detroit",
       "state": "MI",
       "region": "United States",
