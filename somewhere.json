@@ -1,6 +1,14 @@
 {
   "locations": [
     {
+      "lat": 51.5,
+      "lng": -0.1,
+      "city": "London",
+      "state": "England",
+      "region": "United Kingdom",
+      "timestamp": 1796810410019
+    },
+    {
       "lat": 42.2,
       "lng": -83.4,
       "city": "Romulus",
